@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "742975119356",
+    "project_id": "ethicfin-b8b16",
+    "storage_bucket": "ethicfin-b8b16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742975119356:android:b470677979c32dadcd9c79",
+        "android_client_info": {
+          "package_name": "com.example.ethinfin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLVLkljVxa4NngRSqVyL_uOUckh8g2n9s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
